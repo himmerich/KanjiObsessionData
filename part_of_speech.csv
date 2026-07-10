@@ -1,0 +1,83 @@
+Id;part_of_speech;abbreviation;explanation
+1;'ku' adjective (archaic);adj-く;### Archaic 'ku' Adjective&An older form of adjectives ending in **-ku**.&Often seen in classical literature or set phrases.&Example: **たかく** (Classical) vs **高い** (Modern).
+2;'shiku' adjective (archaic);adj-しく;### Archaic 'shiku' Adjective&An older form of adjectives ending in **-shiku**.&Common in classical Japanese poetry and prose.&Example: **うつくしく** (Classical) vs **美しい** (Modern).
+3;'taru' adjective;adj-たる;### 'Taru' Adjective&Adjectives that use the suffix **-taru** (たる).&These are predominantly formal or literary words.&Example: **堂々たる** (doudoutaru - magnificent).
+4;Godan verb - -aru special class;v5-ある;### Godan Verb (-aru special)&A small group of verbs that end in **-aru** and have slightly irregular polite forms.&Includes: **ある**, **いらっしゃる**, **おっしゃる**, **くださる**, **なさる**.&Polite form: **あります**, **いらっしゃいます**.
+5;Godan verb - Iku/Yuku special class;v5-行く;### Godan Verb (Iku/Yuku)&The verb **行く** (to go).&It is a 'special' class because its **Te-form** is **行って** (itte) rather than the expected *iite*.
+6;Godan verb with 'bu' ending;v5-ぶ;### Godan Verb (-bu)&Verbs ending in **-bu** (ぶ).&**Conjugation (Te-form):**&ぶ → んで (e.g., 遊ぶ → 遊んで).
+7;Godan verb with 'gu' ending;v5-ぐ;### Godan Verb (-gu)&Verbs ending in **-gu** (ぐ).&**Conjugation (Te-form):**&ぐ → いで (e.g., 泳ぐ → 泳いで).
+8;Godan verb with 'ku' ending;v5-く;### Godan Verb (-ku)&Verbs ending in **-ku** (く).&**Conjugation (Te-form):**&く → いて (e.g., 書く → 書いて).
+9;Godan verb with 'mu' ending;v5-む;### Godan Verb (-mu)&Verbs ending in **-mu** (む).&**Conjugation (Te-form):**&む → んで (e.g., 読む → 読んで).
+10;Godan verb with 'nu' ending;v5-ぬ;### Godan Verb (-nu)&Verbs ending in **-nu** (ぬ).&The only common modern verb in this class is **死ぬ** (shinu - to die).&**Conjugation (Te-form):**&ぬ → んで (e.g., 死ぬ → 死んで).
+11;Godan verb with 'ru' ending;v5-る;### Godan Verb (-ru)&Standard verbs ending in **-る**. Be careful not to confuse them with Ichidan verbs!&**Conjugation (Te-form):**&る → って (e.g., 作る → 作って).
+12;Godan verb with 'ru' ending (irregular verb);v5-る;### Irregular Godan Verb (-ru)&Verbs that end in **-る** but don't strictly follow all standard patterns or have historical quirks.&Example: **居る** (oru).
+13;Godan verb with 'su' ending;v5-す;### Godan Verb (-su)&Verbs ending in **-su** (す). Many of these are transitive.&**Conjugation (Te-form):**&す → して (e.g., 話す → 話して).
+14;Godan verb with 'tsu' ending;v5-つ;### Godan Verb (-tsu)&Verbs ending in **-tsu** (つ).&**Conjugation (Te-form):**&つ → って (e.g., 待つ → 待って).
+15;Godan verb with 'u' ending;v5-う;### Godan Verb (-u)&Verbs ending in **-う**. Be careful: if a consonant precedes it, it's Godan.&**Conjugation (Te-form):**&う → って (e.g., 買う → 買って).
+16;Godan verb with 'u' ending (special class);v5-うs;### Special Godan Verb (-u)&Specific verbs ending in **-u** with historical or class-based irregularities.&Example: Verbs ending in **-uu** (Historical).
+17;Ichidan verb;v1;### Ichidan Verb&Verbs ending in **-iru** or **-eru** that follow a safe, simple conjugation pattern.&**Conjugation (Te-form):**&Drop the **-る** and add **-て** (e.g., 食べる → 食べて).
+18;Ichidan verb - kureru special class;v1-くれる;### Irregular Ichidan (kureru)&The verb **くれる** (to give).&It behaves mostly like an Ichidan verb but has special imperative or honorific connotations.
+19;Ichidan verb - zuru verb (alternative form of -jiru verbs);v1-z;### Zuru Verb&A subset of Ichidan verbs ending in **-zuru** (archaic for **-jiru**).&Often used in formal writing or found in older texts.
+20;Kuru verb - special class;v-来る;### Kuru Verb (Irregular)&The verb **来る** (kuru - to come).&This is one of the target's two main irregular verbs.&**Conjugation:**&| Form | Japanese |&|---|---|&| Polte | 来ます |&| Te-form | 来て |
+21;Nidan verb (lower class) with 'dzu' ending (archaic);v2-づ;### Archaic Nidan (-dzu)&Classical verb form ending in **-dzu**.&Modern Japanese has consolidated most of these into Ichidan or Godan verbs.
+22;Nidan verb (lower class) with 'gu' ending (archaic);v2-ぐ;### Archaic Nidan (-gu)&Classical verb form ending in **-gu**.&Historical predecessor to modern verb patterns.
+23;Nidan verb (lower class) with 'hu/fu' ending (archaic);v2-ふ;### Archaic Nidan (-hu/fu)&Classical verb form ending in **-hu** (pronounced *fu* or *u*).&Historical form used in classical literature.
+24;Nidan verb (lower class) with 'ku' ending (archaic);v2-く;### Archaic Nidan (-ku)&Classical verb form ending in **-ku**.&Essential for reading Classical Japanese texts.
+25;Nidan verb (lower class) with 'mu' ending (archaic);v2-む;### Archaic Nidan (-mu)&Classical verb form ending in **-mu**.&Found in historical Japanese documentation.
+26;Nidan verb (lower class) with 'nu' ending (archaic);v2-nu;### Archaic Nidan (-nu)&Classical verb form ending in **-nu**.
+27;Nidan verb (lower class) with 'ru' ending (archaic);v2-る;### Archaic Nidan (-ru)&Classical verb form ending in **-る**.
+28;Nidan verb (lower class) with 'su' ending (archaic);v2-す;### Archaic Nidan (-su)&Classical verb form ending in **-す**.
+29;Nidan verb (lower class) with 'tsu' ending (archaic);v2-つ;### Archaic Nidan (-tsu)&Classical verb form ending in **-つ**.
+30;Nidan verb (lower class) with 'u' ending and 'we' conjugation (archaic);v2-う;### Archaic Nidan (-we)&A rare classical verb conjugation involving the 'we' sound.
+31;Nidan verb (lower class) with 'yu' ending (archaic);v2-ゆ;### Archaic Nidan (-yu)&Classical verb form ending in **-ゆ**.
+32;Nidan verb (lower class) with 'zu' ending (archaic);v2-ず;### Archaic Nidan (-zu)&Classical verb form ending in **-ず**.
+33;Nidan verb (upper class) with 'bu' ending (archaic);v2-ぶ;### Archaic Upper Nidan (-bu)&Upper class Nidan verb ending in **-bu**.
+34;Nidan verb (upper class) with 'gu' ending (archaic);v2-ぐ;### Archaic Upper Nidan (-gu)&Upper class Nidan verb ending in **-gu**.
+35;Nidan verb (upper class) with 'hu/fu' ending (archaic);v2-ふ;### Archaic Upper Nidan (-hu/fu)&Upper class Nidan verb ending in **-hu**.
+36;Nidan verb (upper class) with 'ku' ending (archaic);v2-く;### Archaic Upper Nidan (-ku)&Upper class Nidan verb ending in **-ku**.
+37;Nidan verb (upper class) with 'ru' ending (archaic);v2-る;### Archaic Upper Nidan (-ru)&Upper class Nidan verb ending in **-る**.
+38;Nidan verb (upper class) with 'tsu' ending (archaic);v2-つ;### Archaic Upper Nidan (-tsu)&Upper class Nidan verb ending in **-つ**.
+39;Nidan verb (upper class) with 'yu' ending (archaic);v2-ゆ;### Archaic Upper Nidan (-yu)&Upper class Nidan verb ending in **-ゆ**.
+40;Nidan verb with 'u' ending (archaic);v2-う;### Archaic Nidan (-u)&Classical Japanese verb ending in **-u**.
+41;Yodan verb with 'bu' ending (archaic);v4-ぶ;### Archaic Yodan (-bu)&Four-grade classical verb ending in **-bu**.
+42;Yodan verb with 'gu' ending (archaic);v4-ぐ;### Archaic Yodan (-gu)&Four-grade classical verb ending in **-gu**.
+43;Yodan verb with 'hu/fu' ending (archaic);v4-ふ;### Archaic Yodan (-hu/fu)&Four-grade classical verb ending in **-hu**.
+44;Yodan verb with 'ku' ending (archaic);v4-く;### Archaic Yodan (-ku)&Four-grade classical verb ending in **-ku**.
+45;Yodan verb with 'mu' ending (archaic);v4-む;### Archaic Yodan (-mu)&Four-grade classical verb ending in **-mu**.
+46;Yodan verb with 'ru' ending (archaic);v4-る;### Archaic Yodan (-ru)&Four-grade classical verb ending in **-る**.
+47;Yodan verb with 'su' ending (archaic);v4-す;### Archaic Yodan (-su)&Four-grade classical verb ending in **-す**.
+48;Yodan verb with 'tsu' ending (archaic);v4-つ;### Archaic Yodan (-tsu)&Four-grade classical verb ending in **-つ**.
+49;adjectival nouns or quasi-adjectives (keiyodoshi);adj-な;### Na-Adjective (Keiyodoshi)&Adjectives that require the particle **な** when preceding a noun.&Example: **きれいな** (beautiful).&Function like nouns in some ways.
+50;adjective (keiyoushi);adj-i;### I-Adjective (Keiyoushi)&True adjectives that end in **い**.~They can be conjugated directly into negative, past, or adverbial forms.&Example: **新しい** (new).
+51;adjective (keiyoushi) - yoi/ii class;adj-ix;### Adjective (yoi/ii)&The adjective **良い/いい** (good).&It is special because the first syllable changes in all forms except the dictionary form:&- **よくない** (not good)&- **よかった** (was good)
+52;adverb (fukushi);adv;### Adverb (Fukushi)&Words that modify verbs, adjectives, or other adverbs.&Example: **とても** (very), **ゆっくり** (slowly).
+53;adverb taking the 'to' particle;adj-と;### Adverb (+to)&Adverbs that typically take the particle **と** (to).&Often used for onomatopoeia or specific actions.&Example: **はっきりと** (clearly).
+54;archaic/formal form of na-adjective;adj-なり;### Archaic Na-Adjective (-nari)&Historical form of Na-adjectives using **なり** instead of **な**.&Common in formal or literary contexts.
+55;auxiliary;aux;### Auxiliary Word&A functional word that provides grammatical information rather than lexical meaning.
+56;auxiliary adjective;aux-adj;### Auxiliary Adjective&An adjective used in combination with other words to add meaning (like **〜ほしい** or **〜づらい**).
+57;auxiliary verb;aux-v;### Auxiliary Verb&A verb used with another verb to express tense, aspect, or mood (like **〜たい** or **〜ている**).
+58;conjunction;conj;### Conjunction&Words used to connect sentences or clauses.&Example: **そして** (and), **しかし** (but).
+59;copula;cop;### Copula&A word used to link the subject with a predicate.&The primary Japanese copula is **だ** (da) or **です** (desu).
+60;counter;ctr;### Counter&Special words used for counting specific objects.&Example: **〜つ** (units), **〜本** (long objects).
+61;expressions (phrases, clauses, etc.);exp;### Expressions&Commonly used phrases, idioms, or sentences that function as a single unit.&Example: **お元気ですか** (How are you?).
+62;interjection (kandoushi);int;### Interjection (Kandoushi)&Words used to express strong emotion or to grab attention.&Example: **えっと** (uhm), **すごい** (wow!).
+63;intransitive verb;vi;### Intransitive Verb&A verb that does not take a direct object.&Example: **行く** (to go), **咲く** (to bloom).
+64;irregular nu verb;vぬi;### Irregular Nu-Verb&A very rare class of archaic verbs ending in **ぬ**.
+65;irregular ru verb, plain form ends with -ri;vるi;### Irregular Ru-Verb (-ri)&Historical irregular verbs ending in **-ri** (like **あり**, **居り**).
+66;noun (common) (futsuumeishi);n;### Common Noun&Common words referring to objects or concepts.&Example: **本** (book), **愛** (love).
+67;noun or participle which takes the aux. verb suru;vする;### Suru-Noun&A noun that can be turned into a verb by adding **する** (suru).&Example: **勉強する** (to study).
+68;noun or verb acting prenominally;adj-f;### Prenominal Noun/Verb&Words that function as adjectives before a noun despite being nouns or verbs.
+69;noun, used as a prefix;n-pref;### Noun Prefix&A noun that is attached to the beginning of other words to modify their meaning.&Example: **大-** (dai- - big/great, as in 大仕事).
+70;noun, used as a suffix;n-suf;### Noun Suffix&A noun that is attached to the end of other words to modify their meaning.&Example: **-人** (-jin - person, as in 日本人).
+71;nouns which may take the genitive case particle 'no';adj-の;### No-Adjective&Nouns that function as adjectives when followed by the particle **の**.&Example: **本当の** (real).
+72;numeric;num;### Numeric Word&Words representing numbers or numerical concepts.
+73;particle;prt;### Particle&Small functional words that define the relationships between parts of a sentence.&Example: **は**, **が**, **を**, **に**.
+74;pre-noun adjectival (rentaishi);adj-pn;### Pre-noun Adjectival&Words used only before nouns, never at the end of a sentence.&Example: **この** (this), **ある** (a certain).
+75;prefix;pref;### Prefix&A word element added to the beginning of a word.&Example: **お〜** (honorific).
+76;pronoun;pn;### Pronoun&Words used to replace a noun.&Example: **私** (I), **これ** (this).
+77;su verb - precursor to the modern suru;v-su;### Archaic Su-Verb&The historical predecessor to the modern verb **する**.
+78;suffix;suf;### Suffix&A word element added to the end of a word.&Example: **〜さん** (honorific).
+79;suru verb - included;v-suru;### Suru Verb&Verbs formed by **noun + する**.
+80;suru verb - special class;v-suru-s;### Special Suru Verb&Verbs ending in **する** with unique or specialized conjugation patterns.
+81;transitive verb;vt;### Transitive Verb&A verb that takes a direct object (marked by the particle **を**).&Example: **食べる** (to eat), **書く** (to write).
+82;unclassified;unc;### Unclassified&Words that don't fit clearly into other categories.

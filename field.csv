@@ -1,0 +1,97 @@
+Id;field;abbreviation;explanation
+1;Buddhism;Bud.;### Buddhism&Terms related to Buddhism.&Japan's major religion alongside Shinto, introduced from China and Korea.&Includes schools like Zen, Jodo, and Shingon.
+2;Chinese mythology;ChiMyth;### Chinese Mythology&Figures and stories from traditional Chinese folklore.&Many of these myths influenced Japanese culture and legends.
+3;Christianity;Chr.;### Christianity&Terms related to the Christian faith.&Introduced to Japan in the 16th century by Jesuit missionaries.
+4;Greek mythology;GrkMyth;### Greek Mythology&Figures, gods, and heroes from ancient Greek mythology.&Commonly referenced in Western-influenced literature and art.
+5;Internet;Net;### Internet&Terms related to online culture, networking, and social media.&Includes slang and technical terms used in digital spaces.
+6;Japanese mythology;JapMyth;### Japanese Mythology&Figures and stories from Shinto and Japanese folklore.&Revolves around the creation of the Japanese archipelago and various 'kami'.
+7;Roman mythology;RomMyth;### Roman Mythology&Figures and stories from ancient Roman mythology.&Often identical or similar to Greek mythological equivalents.
+8;Shinto;Shinto;### Shinto&Japan's indigenous religion.&Centers on the worship of 'kami' (spirits) residing in nature, objects, and ancestors.
+9;agriculture;Agr.;### Agriculture&Terms related to farming, crop production, and land cultivation.&Includes tools, techniques, and specific agricultural products.
+10;anatomy;Anat.;### Anatomy&Terms related to the internal structure of living organisms.&Includes names of bones, organs, and physiological systems.
+11;archeology;Arch.;### Archeology&Study of human history and prehistory through the excavation of sites.&Includes analysis of artifacts and other physical remains.
+12;architecture;Archit.;### Architecture&Design, planning, and construction of buildings and structures.&Includes both traditional Japanese styles and modern construction.
+13;art, aesthetics;Art;### Art & Aesthetics&Terms related to visual arts, design, and the philosophy of beauty.&Covers painting, sculpture, and aesthetic principles like 'wabi-sabi'.
+14;astronomy;Astron.;### Astronomy&Study of celestial objects, space, and the physical universe.&Includes names of stars, planets, and astronomical phenomena.
+15;audiovisual;AV;### Audiovisual&Related to both sound and visual components.&Common in media production, electronics, and educational technology.
+16;aviation;Avi.;### Aviation&Operations and design of aircraft and the aviation industry.&Includes flight terminology and aerial navigation.
+17;baseball;Baseb.;### Baseball&Terms specific to the sport of baseball.&Extremely popular in Japan (Yakyuu), with its own professional leagues and high school tournaments.
+18;biochemistry;Bioch.;### Biochemistry&Chemical processes within and relating to living organisms.&Combines principles of biology and chemistry.
+19;biology;Biol.;### Biology&Scientific study of living organisms.&Covers life cycles, evolution, and biological classifications.
+20;botany;Bot.;### Botany&Scientific study of plants.&Includes plant physiology, structure, and classification.
+21;boxing;Box.;### Boxing&Terms related to the sport of professional and amateur boxing.&Includes techniques, equipment, and match terminology.
+22;business;Bus.;### Business&Terms related to commerce, trade, finance, and corporate environments.&Essential for professional and formal Japanese contexts.
+23;card games;Cards;### Card Games&Terms related to various card games (Toranpu).&Includes western cards as well as traditional Japanese styles.
+24;chemistry;Chem.;### Chemistry&Scientific study of substances and their interactions.&Covers elements, compounds, and chemical reactions.
+25;civil engineering;CivEng;### Civil Engineering&Design, construction, and maintenance of public infrastructure.&Includes roads, bridges, dams, and urban planning.
+26;clothing;Cloth.;### Clothing&Terms related to garments, fashion, and apparel.&Includes both Western attire and traditional Japanese clothing like 'kimono'.
+27;computing;Comp.;### Computing&Terms related to computer science, hardware, and software.&Includes programming, data management, and computer networking.
+28;crystallography;Cryst.;### Crystallography&Study of the arrangement of atoms in crystalline solids.&Used in chemistry, physics, and materials science.
+29;dentistry;Dent.;### Dentistry&Medical field focused on teeth, gums, and oral health.&Includes dental procedures, anatomy, and oral hygiene.
+30;ecology;Ecol.;### Ecology&Study of the relationships between organisms and their environment.&Focuses on ecosystems and environmental conservation.
+31;economics;Econ.;### Economics&Study of the production, consumption, and transfer of wealth.&Covers microeconomics, macroeconomics, and market theories.
+32;electricity, elec. eng.;Elec.;### Electricity&Terms related to electrical energy and electrical engineering.&Covers power generation, circuits, and electrical components.
+33;electronics;Electron.;### Electronics&Technology concerned with the design of circuits and electronic devices.&Distinguished from electricity by its focus on signal processing.
+34;embryology;Embryo.;### Embryology&Study of the formation and development of embryos.&Branch of biology focused on the earliest stages of life.
+35;engineering;Eng.;### Engineering&Broad application of scientific principles to design and build.&Includes various specialized fields of technical problem-solving.
+36;entomology;Ento.;### Entomology&Scientific study of insects.&Covers insect behavior, classification, and ecology.
+37;figure skating;FigSkate;### Figure Skating&Terms related to the sport of figure skating.&A highly popular winter sport in Japan with many world-class athletes.
+38;film;Film;### Film&Terms related to the movie industry, cinematography, and filmmaking.&Covers production roles, genres, and technical equipment.
+39;finance;Fin.;### Finance&Management of money, banking, and investments.&Includes banking terms, financial markets, and fiscal policy.
+40;fishing;Fish.;### Fishing&Terms related to the activity or industry of catching fish.&A major part of Japanese culture and economy.
+41;food, cooking;Cook;### Food & Cooking&Terms related to culinary arts, ingredients, and nutrition.&Includes traditional Japanese cuisine (Washoku) and cooking techniques.
+42;gardening, horticulture;Gard.;### Gardening&Cultivation of plants, garden design, and maintenance.&Includes Japanese garden styles like Zen gardens or Bonsai.
+43;genetics;Gene.;### Genetics&Scientific study of genes, genetic variation, and heredity in organisms.&Fundamental field of modern biology and medicine.
+44;geography;Geog.;### Geography&Study of places and the relationships between people and their environments.&Includes physical features of the Earth and human geography.
+45;geology;Geol.;### Geology&Study of the Earth's physical structure, substance, and history.&Includes rock types, minerals, and tectonic processes.
+46;geometry;Geom.;### Geometry&Branch of mathematics concerned with shapes, sizes, and properties of space.&Fundamental to architecture and engineering.
+47;go (game);Go;### Go (Igo)&Traditional strategic board game for two players.&Played with black and white stones on a grid
+48;golf;Golf;### Golf&Terms related to the sport of golf.&Widely played and enjoyed in Japan, with many courses and a dedicated following.
+49;grammar;Gram.;### Grammar&System of rules governing the structure and composition of a language.&Includes parts of speech, syntax, and conjugation.
+50;hanafuda;Hanafuda;### Hanafuda&Traditional Japanese 'flower cards'.&Used for various games like **Koi-Koi**. Each month is represented by a specific plant or flower.
+51;horse racing;Horse;### Horse Racing&Terms related to the sport and industry of horse racing (Keiba).&A major gambling sport in Japan with high-profile events.
+52;kabuki;Kabuki;### Kabuki&Classical Japanese dance-drama.&Characterized by stylized performances, glamorous costumes, and elaborate kumadori makeup.
+53;law;Law;### Law&Terms related to the legal system, legislation, and judiciary.&Essential for legal documentation and formal proceedings.
+54;linguistics;Ling.;### Linguistics&Scientific study of language and its structure.&Includes phonetics, semantics, and language evolution.
+55;logic;Logic;### Logic&Study of the principles of valid reasoning and argument.&Used in philosophy, mathematics, and computer science.
+56;mahjong;Mahj.;### Mahjong&Tile-based game of Chinese origin, popular in Japan.&Involves strategy and skill, often played for entertainment or competition.
+57;manga;Manga;### Manga&Japanese comics or graphic novels.&A global cultural phenomenon with diverse genres for all ages.
+58;martial arts;Mart.;### Martial Arts&Systems of codified practices and traditions of training for combat.&Includes Japanese styles like Judo, Karate, Kendo, and Aikido.
+59;mathematics;Math;### Mathematics&Abstract study of numbers, quantity, structure, and space.&The foundation for all physical sciences.
+60;mechanical engineering;MechEng;### Mechanical Engineering&Design, construction, and use of machines.&One of the oldest and broadest engineering disciplines.
+61;medicine;Med.;### Medicine&Science and practice of diagnosing, treating, and preventing disease.&Includes various clinical and research specialties.
+62;meteorology;Meteor.;### Meteorology&Scientific study of the atmosphere and weather patterns.&Crucial for weather forecasting and climate analysis.
+63;military;Mil.;### Military&Terms related to armed forces, defense, and warfare.&Includes ranks, equipment, and strategic terminology.
+64;mineralogy;Min.;### Mineralogy&Scientific study of minerals and their chemical/physical properties.&Sub-field of geology.
+65;mining;Mine;### Mining&Extraction of valuable minerals or geological materials from the Earth.&Includes techniques for ore extraction and processing.
+66;motorsport;Motor.;### Motorsport&Racing of motorized vehicles (cars, motorcycles).&Japan has a strong presence in global automotive engineering and racing.
+67;music;Mus.;### Music&Art form and cultural activity centered on sound.&Includes theory, instruments, and various genres.
+68;noh;Noh;### Noh&Classical Japanese musical drama.&Performed since the 14th century, characterized by slow movement and the use of masks.
+69;ornithology;Orni.;### Ornithology&Scientific study of birds.&Focuses on bird behavior, ecology, and physiology.
+70;paleontology;Paleo.;### Paleontology&Study of the history of life on Earth based on fossils.&Bridges biology and geology.
+71;pathology;Path.;### Pathology&Scientific study of the causes and effects of diseases.&Fundamental to medical diagnosis and research.
+72;pharmacology;Pharm.;### Pharmacology&Study of drugs and their effects on living systems.&Includes drug development, interactions, and therapeutic uses.
+73;philosophy;Phil.;### Philosophy&Study of the fundamental nature of knowledge, reality, and existence.&Includes ethics, logic, and metaphysics.
+74;photography;Photo;### Photography&Art and practice of creating durable images by recording light.&Includes both artistic and technical terminology.
+75;physics;Phys.;### Physics&Study of matter, energy, and the fundamental laws of the universe.&The most basic of the physical sciences.
+76;physiology;Physio.;### Physiology&Scientific study of the functions and mechanisms in living organisms.&Focuses on how biological systems work.
+77;politics;Pol.;### Politics&Activities associated with the governance of a country or area.&Includes government structures, elections, and public policy.
+78;printing;Print;### Printing&Production of books, newspapers, or other printed material.&Covers both traditional and digital printing technologies.
+79;professional wrestling;Puro.;### Puroresu&Japanese style of professional wrestling.&Known for its 'strong style' and emphasis on realistic combat techniques.
+80;psychiatry;Psychi.;### Psychiatry&Medical specialty focused on the diagnosis and treatment of mental disorders.&Involves both clinical therapy and medication.
+81;psychoanalysis;Psycho.;### Psychoanalysis&Therapeutic method initiated by Sigmund Freud.&Centers on investigating the interaction of conscious and unconscious elements in the mind.
+82;psychology;Psych.;### Psychology&Scientific study of the human mind and behavior.&Covers mental processes, emotions, and personality.
+83;railway;Rail;### Railway&Terms related to trains, tracks, and the railway system.&Japan's railway network (including Shinkansen) is world-renowned.
+84;shogi;Shogi;### Shogi&Traditional Japanese board game often called 'Japanese chess'.&Unique for its 'drop rule' where captured pieces can be played by the captor.
+85;skiing;Ski.;### Skiing&Terms related to the sport of skiing.&Japan is a major destination for winter sports due to its high-quality snow.
+86;sports;Sport;### Sports&General terms related to athletic activities and competition.&Covers many different sporting disciplines.
+87;statistics;Stats;### Statistics&Practice of collecting and analyzing numerical data in large quantities.&Used in research, economics, and data science.
+88;stock market;Stock;### Stock Market&Market for the trading of company stocks and derivatives.&The Tokyo Stock Exchange is one of the largest in the world.
+89;sumo;Sumo;### Sumo&Traditional Japanese style of professional wrestling.&Wrestlers (rikishi) attempt to force each other out of a circular ring (dohyo).
+90;surgery;Surg.;### Surgery&Medical specialty that uses operative manual and instrumental techniques.&Focuses on treating injuries and diseases through intervention.
+91;telecommunications;Telec.;### Telecommunications&Communication at a distance by technological means.&Includes telephony, radio, and satellite communication.
+92;television;TV;### Television&System for transmitting and receiving moving images and sound over distances.&A primary source of entertainment and news in Japan.
+93;trademark;TM;### Trademark&Legally registered symbol or word(s) used to represent a company or product.&Important part of intellectual property law.
+94;veterinary terms;Vet.;### Veterinary&Terms related to the medical treatment and care of animals.&Includes anatomy and diseases specific to animals.
+95;video games;Game;### Video Games&Electronic games involving human interaction with a user interface.&Japan is a major global hub for game development and culture.
+96;zoology;Zoo.;### Zoology&Scientific study of the behavior, structure, and classification of animals.&Branch of biology focused on the animal kingdom.
