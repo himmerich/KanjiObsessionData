@@ -28,7 +28,22 @@ The datasets provided in this repository are derived from the following open-sou
    - **Copyright**: Japanese pitch accent dictionary (`accents.txt`) created by [Miloš Suzuki (mifunetoshiro)](https://github.com/mifunetoshiro/kanjium).
    - **License**: [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
    - **Included Files**: `dictionary.csv` (pitch accent data column).
-   - **Modifications**: Normalized fullwidth characters to halfwidth, stripped grammatical part-of-speech context tags in parentheses, and mapped/merged the accent patterns directly with JMdict dictionary entries.
+   - **Modifications**: Normalized fullwidth characters to halfwidth, stripped grammatical part-of-speech context tags in parentheses, and mapped/merged the accent patterns directly with JMdict dictionary entries by spelling and reading. The accents of the course words were checked against the sources 5 to 7 and corrected where two of them agree.
+
+5. **UniDic** (pitch accent check)
+   - **Copyright**: Copyright (c) 2011-2017, [The UniDic Consortium](https://clrd.ninjal.ac.jp/unidic/). All rights reserved.
+   - **License**: BSD 3-Clause License.
+   - **Use**: Accent types (`aType`) compared with the pitch accents; accents confirmed or corrected with it are in `dictionary.csv` (pitch accent data column).
+
+6. **NAIST Japanese Dictionary** (pitch accent check, through [Open JTalk](https://open-jtalk.sourceforge.net/) and pyopenjtalk-plus)
+   - **Copyright**: Copyright (c) 2009, Nara Institute of Science and Technology, Japan. All rights reserved.
+   - **License**: BSD 3-Clause License.
+   - **Use**: As UniDic.
+
+7. **Wiktionary** (pitch accent check)
+   - **Copyright**: [Wiktionary contributors](https://en.wiktionary.org/).
+   - **License**: [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
+   - **Use**: The accents of the Japanese pronunciation sections (`{{ja-pron}}`), with their dictionary references, compared with the pitch accents; accents confirmed or corrected with it are in `dictionary.csv` (pitch accent data column).
 
 ---
 
